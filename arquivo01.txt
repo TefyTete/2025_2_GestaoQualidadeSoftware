@@ -1,3 +1,4 @@
 Olá Pessoal!!
 Bem-vindos ao novo semestre!
 Boa noite!
+Aula de Git 21/08/2025
